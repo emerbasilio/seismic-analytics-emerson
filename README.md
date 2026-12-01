@@ -16,7 +16,11 @@ La interfaz utiliza Streamlit y Plotly, con tarjetas de indicadores, tres pesta�
 3. Ejecutar `python -m streamlit run app.py`.
 
 ## Publicación
-Pendiente de publicación y verificación. Incorporar aquí el enlace público y una captura real de la aplicación funcionando.
+**Dashboard publicado:** [https://seismic-analytics-emerson.streamlit.app/](https://seismic-analytics-emerson.streamlit.app/)
+
+![Dashboard Seismic Analytics funcionando](dashboard.png)
+
+La captura corresponde a la aplicación publicada antes de los ajustes menores de documentación y etiquetas.
 
 **Estudiante:** Emerson Manuel Basilio Navarro — Grupo 08  
 **Curso:** Programación para el análisis de datos (203008069)  

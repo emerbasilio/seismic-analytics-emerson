@@ -102,7 +102,9 @@ with explore:
             show(px.box(f,x='Magnitude',labels={'Magnitude':'Magnitud'},color_discrete_sequence=COLORS))
         with b:
             st.markdown('### Distribución de profundidad')
-            show(px.histogram(f,x='Depth',nbins=40,labels={'Depth':'Profundidad (km)','count':'Registros'},color_discrete_sequence=['#69a9ff']))
+            fig=px.histogram(f,x='Depth',nbins=40,labels={'Depth':'Profundidad (km)'},color_discrete_sequence=['#69a9ff'])
+            fig.update_yaxes(title_text='Registros')
+            show(fig)
         st.markdown('### Relación entre conteos de estaciones'); station_chart(f)
     st.subheader('Tabla de registros')
     st.dataframe(f[['ID','Year','Tipo','Magnitude','Depth','Latitude','Longitude']],hide_index=True,use_container_width=True)
@@ -122,7 +124,7 @@ with findings:
     st.caption('Resultados de referencia de la Tarea 3 · Catálogo completo, sin filtros')
     st.markdown('''**¿Qué analicé?** El catálogo de eventos significativos reúne 23.412 registros entre 1965 y 2016, con información sobre el tipo de evento, el momento en que ocurrió, la magnitud y la profundidad. El análisis describe los eventos incluidos en esta fuente, no la totalidad de la actividad sísmica del planeta.
 
-**¿Qué encontré?** La gran mayoría de los registros corresponde a terremotos. La magnitud media es aproximadamente 5,88, mientras que las profundidades varían ampliamente. Entre los 636 registros que disponen de ambos conteos de estaciones, los eventos medidos con más estaciones para estimar la profundidad suelen tener más estaciones para estimar la magnitud.
+**¿Qué encontré?** La gran mayoría de los registros corresponde a terremotos. La magnitud media es aproximadamente 5,88, mientras que las profundidades varían ampliamente. En los 636 registros que disponen de ambos conteos de estaciones (aproximadamente el 2,7 % del catálogo), los eventos medidos con más estaciones para estimar la profundidad suelen tener más estaciones para estimar la magnitud.
 
 **¿Qué significa?** La relación entre los conteos no prueba que una medición cause la otra. Los cambios en la frecuencia anual pueden reflejar diferencias de cobertura instrumental o criterios de registro. Tampoco es posible deducir el riesgo para una comunidad únicamente con las magnitudes y profundidades de este catálogo.
 
