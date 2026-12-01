@@ -1,0 +1,5 @@
+1. Descomprimir el ZIP. Crear un repositorio público nuevo en GitHub, por ejemplo seismic-analytics-emerson.
+2. Subir los cinco archivos directamente a la raíz del repositorio.
+3. En https://share.streamlit.io iniciar sesión con GitHub y crear una aplicación. Seleccionar el repositorio nuevo, rama main y archivo app.py.
+4. Elegir una URL disponible, desplegar y probar filtros y pestañas. Capturar la aplicación real.
+5. Actualizar README con enlace y captura; documentar los ejercicios de IA y revisar personalmente la narrativa y las decisiones.
